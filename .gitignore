@@ -8,3 +8,6 @@ __pycache__/
 
 # Staging / review folder (pending deletion review)
 To be deleted/
+
+# Local enrichment work folder
+temp_enrichment/
